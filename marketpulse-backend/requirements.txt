@@ -1,0 +1,6 @@
+Flask
+gunicorn
+google-generativeai
+python-dotenv
+firebase-admin
+requests
